@@ -1,13 +1,13 @@
 {% set name = "mosfit" %}
-{% set version = "2.1.1" %}
-{% set sha256 = "6d24f17380a937f2d29ae3db1433d0450b3b17501bbb1e4c24a7eacd7cca2137" %}
+{% set version = "2.2.0" %}
+{% set sha256 = "70f874997f424c850a9274ea619ea4e817d122511fbdee5457957cb316f3a11e" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: {{ sha256 }}
 
 build:
